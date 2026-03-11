@@ -1,0 +1,2 @@
+Asegurarse que en la GUI de mongo db compass se cree la conexión de : 
+ mongodb://localhost:27017/tareasDB

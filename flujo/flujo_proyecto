@@ -1,0 +1,16 @@
+|Usuario escribe tarea
+        │
+        ▼
+Frontend (Live Server)
+index.html + script.js
+        │
+        ▼
+fetch POST /tareas
+        │
+        ▼
+Backend Node.js
+server.js
+        │
+        ▼
+MongoDB
+tareasDB → tareas
